@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#05070D"/>
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="#1E293B" stroke-width="2"/>
+  <polygon points="32,14 48,23 48,41 32,50 16,41 16,23" fill="none" stroke="#38E1FF" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="32" y="39" font-family="monospace" font-size="18" font-weight="bold" fill="#38E1FF" text-anchor="middle">DS</text>
+  <circle cx="48" cy="46" r="3.5" fill="#38E1FF"/>
+</svg>
