@@ -5,6 +5,7 @@ import { ArrowUpRight } from "lucide-react";
 import { skillCategories } from "@/data/skills";
 import { experience, education, achievements } from "@/data/background";
 import { GITHUB_USERNAME, GITHUB_URL } from "@/data/profile";
+import { fetchGithubRepos } from "@/lib/github";
 
 interface Repo {
   id: number;
@@ -19,10 +20,9 @@ export function EngineeringLedger() {
 
   useEffect(() => {
     let active = true;
-    fetch(`/api/github?username=${encodeURIComponent(GITHUB_USERNAME)}`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        if (active && d?.repos) setRepos(d.repos);
+    fetchGithubRepos(GITHUB_USERNAME)
+      .then((repos) => {
+        if (active) setRepos(repos);
       })
       .catch(() => {});
     return () => {

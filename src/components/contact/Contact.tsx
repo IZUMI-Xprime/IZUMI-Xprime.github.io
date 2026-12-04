@@ -29,27 +29,12 @@ export function Contact() {
     if (!validate()) return;
     setState("sending");
     setServerMsg("");
-    try {
-      const r = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: name.trim(), email: email.trim(), message: message.trim() }),
-      });
-      const j = await r.json();
-      if (!r.ok) {
-        setState("error");
-        setServerMsg(j.error ?? "Something went wrong. Please email directly.");
-        return;
-      }
-      setState("sent");
-      setServerMsg(j.message ?? "Message received.");
-      setName("");
-      setEmail("");
-      setMessage("");
-    } catch {
-      setState("error");
-      setServerMsg("Network error. Please email directly.");
-    }
+    // Static site: no server route. Hand the message to the visitor's mail app.
+    const subject = encodeURIComponent(`Portfolio enquiry — ${name.trim()}`);
+    const body = encodeURIComponent(`${message.trim()}\n\n— ${name.trim()} (${email.trim()})`);
+    window.location.href = `mailto:${EMAIL}?subject=${subject}&body=${body}`;
+    setState("sent");
+    setServerMsg("Opening your mail app — send the draft to finish.");
   };
 
   return (

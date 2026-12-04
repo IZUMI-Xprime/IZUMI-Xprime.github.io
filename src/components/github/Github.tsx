@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { Star, GitFork, ExternalLink, CircleAlert } from "lucide-react";
 import { GithubIcon } from "@/components/ui/BrandIcons";
 import { GITHUB_USERNAME, GITHUB_URL } from "@/data/profile";
+import { fetchGithubRepos } from "@/lib/github";
 import { projects } from "@/data/projects";
 import { SectionHeading, Reveal } from "@/components/ui/Reveal";
 
@@ -27,10 +28,7 @@ export function GithubSection() {
     if (!GITHUB_USERNAME) return;
     (async () => {
       try {
-        const r = await fetch(`/api/github?username=${encodeURIComponent(GITHUB_USERNAME)}`);
-        if (!r.ok) throw new Error("github api failed");
-        const j = await r.json();
-        setRepos(j.repos ?? []);
+        setRepos(await fetchGithubRepos(GITHUB_USERNAME));
       } catch {
         setError(true);
       } finally {
