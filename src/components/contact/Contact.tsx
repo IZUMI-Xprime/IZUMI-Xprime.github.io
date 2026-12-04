@@ -131,7 +131,7 @@ export function Contact() {
                 className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-[2px] bg-[#315c9b] px-6 py-3.5 text-sm font-semibold text-[#fafaf7] transition hover:bg-[#315c9b] disabled:opacity-60 sm:w-auto"
               >
                 {state === "sending" ? <Loader2 size={16} className="animate-spin" /> : <Send size={16} />}
-                {state === "sending" ? "Transmitting…" : "Send Message"}
+                {state === "sending" ? "Opening…" : "Open Mail Draft"}
               </button>
 
               {state === "sent" && (
@@ -144,8 +144,9 @@ export function Contact() {
                   <AlertCircle size={16} className="mt-0.5 shrink-0" /> {serverMsg}
                 </p>
               )}
-              <p className="mt-4 font-mono text-[11px] text-[#646b67]">
-                Validated client + server side. Messages are logged server-side; wire to Resend/SMTP to email.
+              <p className="mt-4 font-mono text-[11px] leading-relaxed text-[#646b67]">
+                Opens a prefilled draft in your mail app — this page is static and does not send
+                messages itself.
               </p>
             </form>
           </Reveal>

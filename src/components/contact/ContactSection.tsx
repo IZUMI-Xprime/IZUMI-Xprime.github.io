@@ -140,7 +140,7 @@ export function ContactSection() {
               className="inline-flex items-center gap-2 rounded-[2px] bg-[#202522] px-7 py-3 text-sm font-medium text-[#f0efe9] transition hover:bg-[#315c9b] disabled:opacity-60"
             >
               {state === "sending" ? <Loader2 size={15} className="animate-spin" /> : null}
-              {state === "sending" ? "Sending..." : "Send Message"}
+              {state === "sending" ? "Opening..." : "Open Mail Draft"}
               <ArrowUpRight size={15} />
             </button>
 
@@ -154,6 +154,10 @@ export function ContactSection() {
                 <AlertCircle size={14} /> {serverMsg}
               </p>
             )}
+            <p className="font-mono text-[11px] leading-relaxed text-[#646b67]">
+              Opens a prefilled draft in your mail app — this page is static and does not send
+              messages itself.
+            </p>
           </form>
         </div>
       </div>
