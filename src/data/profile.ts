@@ -33,7 +33,7 @@ export const profile = {
   educationShort: "PSG College of Technology · Robotics & Automation (2025–2028)",
   initials: "SD",
   /** Hero portrait. Empty string keeps the 3D hardware plate in the hero. */
-  portrait: "/Darnish_Sivaraj/media/profile/portrait.webp",
+  portrait: "/media/profile/portrait.webp",
   socials: {
     linkedin: LINKEDIN_URL,
     github: GITHUB_URL,

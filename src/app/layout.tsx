@@ -23,7 +23,7 @@ const jetbrainsMono = JetBrains_Mono({
   weight: ["400", "500"],
 });
 
-const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://izumi-xprime.github.io/Darnish_Sivaraj/";
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://darnish-sivaraj.dev";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   icons: {
-    icon: "/Darnish_Sivaraj/favicon.svg",
+    icon: "/favicon.svg",
   },
 };
 
