@@ -1,13 +1,11 @@
 import type { NextConfig } from "next";
 
 /**
- * Static export for the GitHub Pages project site:
- * https://izumi-xprime.github.io/Darnish_Sivaraj/
+ * Static export for GitHub Pages (repo `IZUMI-Xprime.github.io`, served at the
+ * domain root). API routes are intentionally gone — the site is fully static.
  */
 const nextConfig: NextConfig = {
   output: "export",
-  // This repository is published below /Darnish_Sivaraj, not at the domain root.
-  basePath: "/Darnish_Sivaraj",
   trailingSlash: true,
   images: { unoptimized: true },
 };
