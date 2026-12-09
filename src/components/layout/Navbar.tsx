@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
-import { RESUME_PDF_PATH, RESUME_PDF_FILENAME } from "@/lib/utils";
+import { RESUME_PDF_PATH, RESUME_PDF_FILENAME, SITE_BASE_PATH } from "@/lib/utils";
 
 const LINKS = [
   { id: "work", label: "Work" },
@@ -16,8 +16,9 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const pathname = usePathname();
-  const onHome = pathname === "/";
-  const hrefFor = (id: string) => (onHome ? `#${id}` : `/#${id}`);
+  const routeWithoutBase = pathname.replace(new RegExp(`^${SITE_BASE_PATH}(?=/|$)`), "") || "/";
+  const onHome = routeWithoutBase === "/";
+  const hrefFor = (id: string) => (onHome ? `#${id}` : `${SITE_BASE_PATH}/#${id}`);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 36);
