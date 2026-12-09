@@ -223,8 +223,8 @@ export const projects: Project[] = [
       galleryLabel: "SEGMENTATION & TRACKING FRAMES",
       buttonLabel: "Demo & Frames",
       video: {
-        src: "/media/wildlife-sentinel/tracking-demo.mp4",
-        poster: "/media/wildlife-sentinel/tracking-poster.jpg",
+        src: "/Darnish_Sivaraj/media/wildlife-sentinel/tracking-demo.mp4",
+        poster: "/Darnish_Sivaraj/media/wildlife-sentinel/tracking-poster.jpg",
         title: "YOLOv8n-Seg + ByteTrack Multi-Subject Demo",
         caption:
           "16-second segmentation and persistent tracking demo: distinct color-coded polygon masks and unique IDs (#1, #2, #3) tracked continuously across occlusions.",
@@ -235,21 +235,21 @@ export const projects: Project[] = [
       },
       photos: [
         {
-          src: "/media/wildlife-sentinel/tracking-poster.jpg",
+          src: "/Darnish_Sivaraj/media/wildlife-sentinel/tracking-poster.jpg",
           title: "Instance Segmentation Masks & Unique IDs",
           caption:
             "YOLOv8n-seg traces exact polygon outlines per individual with distinct tracking colors (#2 green, #3 amber, #1 blue) instead of coarse bounding boxes.",
           tag: "POLYGON MASKS",
         },
         {
-          src: "/media/wildlife-sentinel/occlusion-tracking.jpg",
+          src: "/Darnish_Sivaraj/media/wildlife-sentinel/occlusion-tracking.jpg",
           title: "Occlusion Persistence via ByteTrack",
           caption:
             "ByteTrack association preserves active track IDs through partial overlap and body occlusion without resetting unique individual counts.",
           tag: "BYTETRACK ID",
         },
         {
-          src: "/media/wildlife-sentinel/reentry-persistence.jpg",
+          src: "/Darnish_Sivaraj/media/wildlife-sentinel/reentry-persistence.jpg",
           title: "Multi-Target Separation After Overlap",
           caption:
             "All three subjects remain cleanly separated with persistent identities (#1, #2, #3) fed into the seen_track_ids unique counter.",
@@ -363,8 +363,8 @@ export const projects: Project[] = [
       galleryLabel: "HARDWARE BUILD & AVIONICS GALLERY",
       buttonLabel: "Flight & Photos",
       video: {
-        src: "/media/hexacopter/flight-test.mp4",
-        poster: "/media/hexacopter/flight-poster.jpg",
+        src: "/Darnish_Sivaraj/media/hexacopter/flight-test.mp4",
+        poster: "/Darnish_Sivaraj/media/hexacopter/flight-poster.jpg",
         title: "Outdoor Flight Test — ESM550 Liftoff & Climb",
         caption:
           "24-second unedited field flight test: ground spool-up, low hover trim, and vertical climb under FlySky FS-i6 control.",
@@ -375,49 +375,49 @@ export const projects: Project[] = [
       },
       photos: [
         {
-          src: "/media/hexacopter/hero-ground-rig.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/hero-ground-rig.jpg",
           title: "Flight-Ready ESM550 & FlySky FS-i6 TX",
           caption:
             "Complete 6-rotor platform paired with the FlySky FS-i6 6-channel radio controller — red front orientation arms, white lateral arms, orange BLDC motors, and top GPS 7M puck.",
           tag: "FLIGHT RIG",
         },
         {
-          src: "/media/hexacopter/avionics-stack.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/avionics-stack.jpg",
           title: "Avionics Core & Telemetry Wiring",
           caption:
             "Close-up of the ArduCopter flight controller on blue anti-vibration bobbins, YCRC FPV radio telemetry air module, FlySky FS-iA6B receiver, GPS 7M compass, and XT60 power bus.",
           tag: "AVIONICS",
         },
         {
-          src: "/media/hexacopter/esp32-cam-gimbal.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/esp32-cam-gimbal.jpg",
           title: "Underside ESP32-CAM Servo Tilt Rig",
           caption:
             "Low-angle underbelly view showing the ESP32-CAM vision module mounted on a blue SG90 micro-servo pitch bracket beneath the landing skids, flanked by green and blue nav LEDs.",
           tag: "VISION PAYLOAD",
         },
         {
-          src: "/media/hexacopter/powered-telemetry.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/powered-telemetry.jpg",
           title: "Powered Bench Check & Voltage HUD",
           caption:
             "Live avionics bench test with active green GPS lock LED, illuminated ArduCopter status indicators, green/blue arm navigation lights, and 7-segment LiPo voltage monitor.",
           tag: "BENCH POWER",
         },
         {
-          src: "/media/hexacopter/topdown-tx-rig.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/topdown-tx-rig.jpg",
           title: "Overhead Geometry & Ground Control",
           caption:
             "Top-down rotor clearance and symmetric 60° arm layout beside the FlySky FS-i6 ground transmitter prior to field deployment.",
           tag: "AIRFRAME",
         },
         {
-          src: "/media/hexacopter/airframe-iso.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/airframe-iso.jpg",
           title: "Isometric Full-Frame Assembly",
           caption:
             "Full 3/4 isometric perspective of the ESM550 composite frame, landing gear, propellers, and dual-XT60 power harness.",
           tag: "ASSEMBLY",
         },
         {
-          src: "/media/hexacopter/early-aluminum-frame.jpg",
+          src: "/Darnish_Sivaraj/media/hexacopter/early-aluminum-frame.jpg",
           title: "Prototype V1 — Custom Aluminum Frame",
           caption:
             "Early workshop prototype built on custom square-aluminum arms and hexagonal center plates prior to migrating the propulsion and avionics onto the ESM550 airframe.",
@@ -520,7 +520,7 @@ export const projects: Project[] = [
       buttonLabel: "PCB & Schematic",
       photos: [
         {
-          src: "/media/monocopter/pcb-top.png",
+          src: "/Darnish_Sivaraj/media/monocopter/pcb-top.png",
           title: "3D PCB Top Layer — 2.4GHz MCU, USB-C, 6S Buck & Phase FETs",
           caption:
             "Top-side 3D layout showing the 2.4GHz RF/MCU module (U4) with PCB meander antenna, 16-pin USB Type-C port, boot/reset switches, LMR36506ADDAR 65V buck stage (U2/L2), VBAT/GND pads, and Q2/Q5/Q6 VSON-8 NexFETs.",
@@ -528,7 +528,7 @@ export const projects: Project[] = [
           surface: "studio",
         },
         {
-          src: "/media/monocopter/pcb-bottom.png",
+          src: "/Darnish_Sivaraj/media/monocopter/pcb-bottom.png",
           title: "3D PCB Bottom Layer — Gate Driver, ICM-42688-P, BMP390 & Q1/Q3/Q4",
           caption:
             "Bottom-side 3D layout packing the SPI 3-phase smart gate driver (U6), ICM-42688-P SPI 6-axis IMU (LGA-14), BMP390 I2C barometer (U3), input protection diode (U5), and mirrored Q1/Q3/Q4 VSON-8 MOSFET half-bridges.",
@@ -536,7 +536,7 @@ export const projects: Project[] = [
           surface: "studio",
         },
         {
-          src: "/media/monocopter/schematic-sheet.png",
+          src: "/Darnish_Sivaraj/media/monocopter/schematic-sheet.png",
           title: "EasyEDA V1.0 Full Schematic — Monocopter FC + 20A 6S ESC",
           caption:
             "Complete electrical schematic (V1.0, 2026-11-12): LMR36506 6S→3.3V buck, Schottky VBAT/USB OR-ing, USB-C CC resistors, U4 MCU pinout, SPI 3-phase gate driver with BEMF dividers, 6× CSD18540Q5B MOSFETs, ICM-42688-P IMU, and BMP390 barometer.",
@@ -626,7 +626,7 @@ export const projects: Project[] = [
       buttonLabel: "MASR Build Gallery",
       photos: [
         {
-          src: "/media/masr/cad-iso-bent-arm.webp",
+          src: "/Darnish_Sivaraj/media/masr/cad-iso-bent-arm.webp",
           title: "Complete Linkage — Isometric View",
           caption:
             "Isometric of the assembled arm: the base and distal square plates, three coupled link stages, cross-pin knuckles, and the mid-link controller / display box.",
@@ -634,7 +634,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/masr/cad-near-vertical.webp",
+          src: "/Darnish_Sivaraj/media/masr/cad-near-vertical.webp",
           title: "Near-Vertical Posture — Joint Stack",
           caption:
             "Linkage standing close to vertical, showing the knuckle plates and pin joints that let the two base actuators carry motion up the distal stages.",
@@ -642,7 +642,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/masr/render-studio-bent.webp",
+          src: "/Darnish_Sivaraj/media/masr/render-studio-bent.webp",
           title: "Bent-Arm Studio Render",
           caption:
             "Studio render of the arm bent through its coupled joints, with the base plate shadowed on the floor and the controller box mounted on the mid-link.",
@@ -650,7 +650,7 @@ export const projects: Project[] = [
           surface: "studio",
         },
         {
-          src: "/media/masr/render-studio-lean.webp",
+          src: "/Darnish_Sivaraj/media/masr/render-studio-lean.webp",
           title: "Extended Lean — Studio Render",
           caption:
             "Longer extension of the same two-actuator arm, end plate tilted and the controller / display box carried mid-link across the joint stack.",
@@ -658,7 +658,7 @@ export const projects: Project[] = [
           surface: "studio",
         },
         {
-          src: "/media/masr/render-white-bent.webp",
+          src: "/Darnish_Sivaraj/media/masr/render-white-bent.webp",
           title: "Clean-Background Joint Study",
           caption:
             "Isolated render showing the knuckle joints, cross-pin bosses, and the stacked link sections that make up the coupled arm.",
@@ -666,7 +666,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/masr/cad-vertical-column.webp",
+          src: "/Darnish_Sivaraj/media/masr/cad-vertical-column.webp",
           title: "Folded Column — Front View",
           caption:
             "Arm folded into a straight vertical column in CAD, showing all four link stages and the controller box clamped around the middle link.",
@@ -674,7 +674,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/masr/photo-studio-extended.webp",
+          src: "/Darnish_Sivaraj/media/masr/photo-studio-extended.webp",
           title: "Built Arm on the Bench",
           caption:
             "Photograph of the fabricated arm laid out on the studio surface: yellow link frames, dark pin plates and knuckles, end plates, and the controller box with its twin connectors.",
@@ -682,7 +682,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/masr/cad-flat-links.webp",
+          src: "/Darnish_Sivaraj/media/masr/cad-flat-links.webp",
           title: "Flat Link Layout — Joint Detail",
           caption:
             "Low-angle CAD view along the arm with the links nearly flat, exposing the yellow frame, dark pin plates, and the round knuckle bosses.",
@@ -777,7 +777,7 @@ export const projects: Project[] = [
       buttonLabel: "CAD & Build Journal",
       photos: [
         {
-          src: "/media/janatics/cad-iso-press-bay.webp",
+          src: "/Darnish_Sivaraj/media/janatics/cad-iso-press-bay.webp",
           title: "Cell Isometric — Press, Feeder & Indexing Stations",
           caption:
             "Fusion 360 assembly of the bearing cell: twin vertical press columns, the vane feeder magazine, the helical-gear indexing table, and the belt-driven transfer axis on the baseplate.",
@@ -785,7 +785,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/janatics/cad-iso-electronics.webp",
+          src: "/Darnish_Sivaraj/media/janatics/cad-iso-electronics.webp",
           title: "Reverse Isometric — Valve Manifold & Control Bay",
           caption:
             "Opposite-side view exposing the PLC and relay enclosure, the solenoid valve manifold with pneumatic tubing, proximity sensor brackets, and the linear rail carriage blocks.",
@@ -793,7 +793,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/janatics/cad-top-view-layout.webp",
+          src: "/Darnish_Sivaraj/media/janatics/cad-top-view-layout.webp",
           title: "Top View — Station Layout & Fixture Envelope",
           caption:
             "Plan view used to check fixture envelopes, sensor line-of-sight, cylinder stroke clearance, and the transfer path between feeder, press, and indexing stations.",
@@ -801,7 +801,7 @@ export const projects: Project[] = [
           surface: "photo",
         },
         {
-          src: "/media/janatics/fusion-360-assembly.webp",
+          src: "/Darnish_Sivaraj/media/janatics/fusion-360-assembly.webp",
           title: "Fusion 360 Assembly Tree — Component Breakdown",
           caption:
             "Working assembly with the Fusion 360 browser tree open: rail holders, NEMA 17 drives, helical gear, bearings, and precision set-screw hardware that make up the cell.",
